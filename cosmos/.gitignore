@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Build files
+build/
+.cache/
